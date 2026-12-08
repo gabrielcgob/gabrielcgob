@@ -1,67 +1,73 @@
 
-# Gabriel Barboza
+<p align="center">
+  <img src="./banner.png" alt="Gabriel Barboza — IT Management & Software Engineering" width="100%">
+</p>
 
-**IT Solutions Manager · IT Project Management · Software Engineering**
-
-Bridging technology, people and strategy to deliver meaningful digital solutions.
-
-[Portfolio](https://gabrielbarboza.com.br) · [LinkedIn](https://www.linkedin.com/in/gabrielcgob/)
-
----
+<p align="center">
+  <a href="https://gabrielbarboza.com.br">
+    <img src="https://img.shields.io/badge/Portfolio-252B2D?style=for-the-badge&logo=googlechrome&logoColor=C58B62" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/gabrielcgob/">
+    <img src="https://img.shields.io/badge/LinkedIn-252B2D?style=for-the-badge&logo=linkedin&logoColor=C58B62" alt="LinkedIn">
+  </a>
+</p>
 
 ## About me
 
-I'm an IT Solutions Manager at SEPLAG/AL, working at the intersection of technology, project management and technical team leadership.
+IT Solutions Manager at SEPLAG/AL, with a professional background in software development, technical supervision and IT management.
 
-My professional journey started in software development and evolved into technical supervision and IT management, providing me with both technical and managerial perspectives on the software development lifecycle.
-
-I'm currently pursuing a Bachelor's degree in Computer Engineering at the Federal University of Alagoas (UFAL).
+I work at the intersection of technology, people and strategy, leading technical teams and coordinating digital solutions that support public administration and digital transformation.
 
 ## Areas of expertise
 
-- IT Project Management
-- Technical Team Leadership
-- Software Engineering
-- Digital Transformation
-- IT Service Management
-- Agile Project Management
-- Stakeholder Management
+| Management | Technology |
+| :--- | :--- |
+| IT Project Management | Software Engineering |
+| Technical Team Leadership | Digital Transformation |
+| Stakeholder Management | IT Service Management |
+| Project Planning & Delivery | Agile Practices |
 
 ## Technologies & Tools
 
-**Backend**
+**Software Development**
 
-PHP · Laravel · PostgreSQL · SQLite
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,ts,html,css,nextjs,tailwind&theme=dark" alt="Software development technologies">
+</p>
 
-**Frontend**
+**Databases & Development Tools**
 
-JavaScript · TypeScript · HTML · CSS · Next.js · Tailwind CSS
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,nodejs,git,github,gitlab,vscode&theme=dark" alt="Databases and development tools">
+</p>
 
-**Project Management & Collaboration**
+**Management & Collaboration**
 
-Scrum · Kanban · GitLab · GitHub · Trello · GLPI
-
-**Development & Version Control**
-
-Git · Node.js · Composer
+![Scrum](https://img.shields.io/badge/Scrum-252B2D?style=flat-square)
+![Kanban](https://img.shields.io/badge/Kanban-252B2D?style=flat-square)
+![Trello](https://img.shields.io/badge/Trello-252B2D?style=flat-square&logo=trello&logoColor=C58B62)
+![GLPI](https://img.shields.io/badge/GLPI-252B2D?style=flat-square)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-252B2D?style=flat-square&logo=googlesheets&logoColor=C58B62)
 
 ## Professional experience
 
 | Position | Organization | Period |
-| --- | --- | --- |
-| IT Solutions Manager | SEPLAG/AL | 2023 – Present |
-| IT Technical Advisor | SEPLAG/AL | 2023 |
-| Software Development Intern | SEPLAG/AL | 2021 – 2022 |
+| :--- | :--- | :--- |
+| IT Solutions Manager | SEPLAG/AL | Aug 2023 – Present |
+| IT Technical Advisor | SEPLAG/AL | Jan 2023 – Jul 2023 |
+| Software Development Intern | SEPLAG/AL | Nov 2021 – Dec 2022 |
 
 ## Selected projects
 
-- **Agendamento Já!** — Public service scheduling platform.
-- **Assina Aí** — Event and attendance management.
-- **REMOBI** — Public asset reuse and management.
-- **Visão Alagoas 2030** — Strategic planning platform.
-- **Personal Portfolio** — Professional experience, projects and publications.
+| Project | Description |
+| :--- | :--- |
+| **Agendamento Já!** | Public service scheduling platform |
+| **Assina Aí** | Event and attendance management |
+| **REMOBI** | Public asset reuse and management |
+| **Visão Alagoas 2030** | Strategic planning platform |
+| **Personal Portfolio** | Professional experience, projects and publications |
 
-Explore my professional projects at [gabrielbarboza.com.br](https://gabrielbarboza.com.br).
+Explore more projects on my [professional portfolio](https://gabrielbarboza.com.br).
 
 ## Publications
 
@@ -79,12 +85,10 @@ Cultura de Valorização e Resultados: desenvolvimento e implementação de um s
 
 Federal University of Alagoas — UFAL
 
-Expected graduation: 2027
+In progress · Expected graduation: 2027
 
 ---
 
-### Let's connect
-
-[Professional Portfolio](https://gabrielbarboza.com.br) · [LinkedIn](https://www.linkedin.com/in/gabrielcgob/)
-
-*Technology with purpose.*
+<p align="center">
+  <i>Technology with purpose.</i>
+</p>
